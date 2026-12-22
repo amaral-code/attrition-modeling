@@ -1,0 +1,10 @@
+experiment,idea,against,auc,sd,gain,error,decision,seconds
+0_base_rate,Same probability for everybody. Checks that the measure gives 0.5.,,0.50000,0.00000,0.00000,0.00000,reference,1
+1_logistic,A simple model that anyone can explain is already useful.,0_base_rate,0.68773,0.00181,0.18773,0.00081,keep,41
+2_trees,Trees find combinations that the straight line misses.,1_logistic,0.70423,0.00235,0.01650,0.00048,keep,166
+3_pay,"What matters is pay compared with the same job nearby, not pay alone.",2_trees,0.70412,0.00231,-0.00011,0.00006,drop,141
+4_encoding,"Cities, industries and jobs have different rates; the rate itself helps more than a code.",2_trees,0.70474,0.00140,0.00051,0.00050,drop,184
+5_deeper,Bigger trees and more rounds still have something to learn.,2_trees,0.70430,0.00238,0.00007,0.00048,drop,261
+6_slower,"Smaller trees, slower and with more regularisation.",2_trees,0.70307,0.00244,-0.00116,0.00022,drop,229
+7_xgboost,"Another library, with rates by category, makes different mistakes.",2_trees,0.70305,0.00186,-0.00118,0.00028,drop,198
+8_blend,Average of LightGBM and XGBoost.,2_trees,0.70582,0.00218,0.00159,0.00011,keep,0
