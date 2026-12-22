@@ -1,0 +1,13 @@
+{
+  "competition": "playground-series-s6e12",
+  "notebook": "https://www.kaggle.com/code/alphacreditengine/employee-attrition-a-small-honest-pipeline",
+  "submitted": "2026-12-22",
+  "submissions": 1,
+  "rows_train": 699689,
+  "rows_test": 299867,
+  "auc_folds": {"logistic": 0.83105, "lightgbm": 0.8356, "xgboost": 0.83565, "average": 0.83586},
+  "public_score": 0.83716,
+  "public_rank": 1712,
+  "teams": 2554,
+  "first_place_score": 0.8451
+}

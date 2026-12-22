@@ -66,3 +66,12 @@ def test_only_totals_are_published():
 )
 def test_readme_numbers_come_from_the_results(text):
     assert text in README
+
+
+def test_kaggle_numbers_in_readme():
+    k = json.loads((ROOT / "results/competition.json").read_text(encoding="utf-8"))
+    for name, auc in k["auc_folds"].items():
+        assert f"{auc:.5f}" in README, name
+    assert f"**{k['public_score']:.4f}**" in README
+    assert f"place {k['public_rank']:,} of {k['teams']:,} teams" in README
+    assert k["notebook"] in README
