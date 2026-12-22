@@ -32,3 +32,9 @@ All on the same five folds of 540 thousand training rows. The full table is in [
 The file describes the whole year, so many columns were written after the resignation. Before any model I took out December pay, months worked, days of sick leave, reason and month of leaving, and company size on 31 December.
 
 Tenure needed care. The file has the tenure on the last day of work. I bring it back to 1 January and keep only wide bands, because the exact day of leaving is unknown and small differences would separate who left from who stayed.
+
+## In the Kaggle competition
+
+On 22 December 2026 the same code ran on Playground Series S6E12, whose data is synthetic. A model could not tell train from test (AUC 0.500), so I expected the folds and the leaderboard to agree. They did: 0.8359 in the folds, 0.8372 in the public score.
+
+Place 1,712 of 2,554 is not a good place. The first is 0.008 ahead, and I made no column for this data. What I take from it is that the folds can be trusted, so the next ideas can be judged at home and not by the leaderboard.

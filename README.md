@@ -2,7 +2,7 @@
 
 **On 31 January, which employees should a head of people talk to first?** The metric that moves is the share of the year's resignations that are in the list.
 
-[**Open the dashboard**](https://amaral-code.github.io/attrition-modeling/) · [Diary of experiments](docs/diary.md) · [Notebook for Kaggle](notebook/attrition.ipynb) · [Resumo em português](#resumo-em-português)
+[**Open the dashboard**](https://amaral-code.github.io/attrition-modeling/) · [Diary of experiments](docs/diary.md) · [Notebook on Kaggle](https://www.kaggle.com/code/alphacreditengine/employee-attrition-a-small-honest-pipeline) · [Resumo em português](#resumo-em-português)
 
 [![CI](https://github.com/amaral-code/attrition-modeling/actions/workflows/ci.yml/badge.svg)](https://github.com/amaral-code/attrition-modeling/actions/workflows/ci.yml)
 
@@ -22,7 +22,18 @@
 
 The code reads any folder in the format of a Kaggle competition (`train.csv`, `test.csv`, `sample_submission.csv`) with a yes-or-no target, and finds the columns by itself. It was made for [Playground Series S6E12, Predicting Employee Attrition](https://www.kaggle.com/competitions/playground-series-s6e12), open until 31 December 2026.
 
-**Nothing has been submitted yet.** The numbers above come from the real data, not from the competition. To enter, accept the rules with your own account and run:
+**One submission, on 22 December 2026.** The [public notebook](https://www.kaggle.com/code/alphacreditengine/employee-attrition-a-small-honest-pipeline) learned from 699,689 rows in 10 minutes:
+
+| Model | AUC in five folds |
+| --- | --- |
+| Logistic regression | 0.83105 |
+| LightGBM | 0.83560 |
+| XGBoost | 0.83565 |
+| Average of the two | 0.83586 |
+
+The public score is **0.8372**, close to what the folds said. It is place 1,712 of 2,554 teams that day, below the middle; the first place had 0.8451. The pipeline went in as it was, with no idea made for this data. The average won in all five folds here too, by less than on the real data. These numbers are from the competition; the ones at the top of this page are from the real records.
+
+To run it with your own account, accept the rules and:
 
 ```
 python -m extract.kaggle playground-series-s6e12
@@ -80,4 +91,4 @@ pytest                      # small tables with known answers, no download
 
 **Recomendação:** começar pelos 10% com maior risco, com o modelo sem esses quatro dados. Se repor alguém custa três salários e uma conversa em dez funciona, vale gastar até R$ 450 por pessoa da lista.
 
-O mesmo código está pronto para a competição do Kaggle de dezembro. Nada foi enviado ainda: isso depende de entrar com a conta e aceitar as regras.
+O mesmo código rodou na competição do Kaggle de dezembro, em um [notebook público](https://www.kaggle.com/code/alphacreditengine/employee-attrition-a-small-honest-pipeline). Um envio, em 22/12/2026: nota pública 0,8372, posição 1.712 de 2.554 equipes, abaixo do meio da tabela. O código entrou como estava, sem nada feito só para aqueles dados.
