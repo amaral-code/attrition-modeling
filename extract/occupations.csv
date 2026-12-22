@@ -1,0 +1,30 @@
+occupation,name,family
+211205,Statistician,data
+211210,Applied statistician,data
+211215,Theoretical statistician,data
+211220,Data scientist,data
+212305,Database administrator,data
+212205,Application engineer,development
+212210,Computer equipment engineer,development
+212215,Operating systems engineer,development
+212405,Systems development analyst,development
+212425,IT solutions architect,development
+212430,IT test analyst,development
+317105,Internet programmer,development
+317110,Information systems programmer,development
+317120,Multimedia programmer,development
+212310,Network administrator,infrastructure and support
+212315,Operating systems administrator,infrastructure and support
+212410,Network analyst,infrastructure and support
+212415,Automation systems analyst,infrastructure and support
+212420,Computer support analyst,infrastructure and support
+317205,Computer operator,infrastructure and support
+317210,Help desk technician,infrastructure and support
+212320,Information security administrator,security
+123605,IT director,management
+142505,Network manager,management
+142510,Systems development manager,management
+142515,IT production manager,management
+142520,IT project manager,management
+142525,IT security manager,management
+142530,IT technical support manager,management
