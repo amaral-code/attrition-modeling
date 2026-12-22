@@ -1,0 +1,48 @@
+{
+  "rows": 771663,
+  "train": 540164,
+  "test": 231499,
+  "resigned": 0.0958,
+  "auc_cv": 0.7058,
+  "auc_test": 0.7046,
+  "auc_low": 0.701,
+  "auc_high": 0.7077,
+  "auc_parts": {
+    "2_trees": 0.7028,
+    "7_xgboost": 0.7021,
+    "8_blend": 0.7046
+  },
+  "top": [
+    {
+      "share": 0.05,
+      "resigned": 0.2449,
+      "of_all": 0.1278,
+      "times_average": 2.5554
+    },
+    {
+      "share": 0.1,
+      "resigned": 0.2187,
+      "of_all": 0.2282,
+      "times_average": 2.2821
+    },
+    {
+      "share": 0.2,
+      "resigned": 0.1939,
+      "of_all": 0.4048,
+      "times_average": 2.024
+    },
+    {
+      "share": 0.3,
+      "resigned": 0.1745,
+      "of_all": 0.5462,
+      "times_average": 1.8207
+    }
+  ],
+  "example": {
+    "pay": 6860.71,
+    "months": 3,
+    "works": 0.1,
+    "list": 450.1312,
+    "random": 197.1768
+  }
+}

@@ -1,0 +1,17 @@
+variable,effect
+Tenure,0.3763
+Age,0.3622
+Industry,0.1270
+Type of company,0.0730
+City,0.0697
+Pay,0.0552
+Occupation,0.0545
+Race,0.0388
+State,0.0337
+Hours,0.0305
+Sex,0.0222
+Schooling,0.0200
+Small company,0.0093
+Disability,0.0088
+Contract,0.0032
+Nationality,0.0004
